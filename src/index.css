@@ -157,6 +157,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    padding-bottom: 65px;
 }
 
 .tournament-card {
@@ -539,6 +540,7 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 12px;
+    padding-bottom: 60px;
 }
 
 .participant-card {

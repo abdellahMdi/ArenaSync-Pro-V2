@@ -183,6 +183,7 @@ const DetailsPage = ({ tournament, onBack }) => {
                 <option value="Confirmed">Confirmed</option>
               </select>
             </div>
+            
             <div className="registration-actions">
               <button
                 type="button"
